@@ -40,7 +40,7 @@ dev = ["pytest>=8.0"]
 netsleuth = "netsleuth.cli:main"
 
 [project.urls]
-Documentation = "https://github.com/yourname/netsleuth#readme"
+Repository = "https://github.com/jeremymungai/netsleuth.git"
 
 [tool.setuptools.packages.find]
 include = ["netsleuth*"]
