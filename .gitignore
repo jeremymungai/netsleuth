@@ -18,3 +18,9 @@ examples/carved/
 .venv/
 venv/
 tmp/
+
+# local scratch outputs
+out.txt
+covert.json
+r.json
+r.md
